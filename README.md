@@ -31,6 +31,8 @@ Skills 提供的是可重用的操作規則；能否讀檔、執行程式或呼�
 
 挑選需要的 Skill，把整個資料夾複製到目標 Agent 平台支援的 Skills 位置，保留 `SKILL.md` 與附屬檔案。啟用前先閱讀每份 Skill 的適用條件。
 
+想快速了解 Skill 之間的分工、驗證工具與規劃流程，可先看[技術地圖](docs/TECHNICAL_MAP_20261203.md)。
+
 ```text
 skills/
 ├── preventive-repair/
